@@ -1,13 +1,17 @@
 # Meeting 1 Minutes
 
-The meeting occurred on Tuesday, January 28th, from 2:00 pm to 3:05 pm. Location: Discord voice call, SOEN 341 Team Zero server.
+Regular weekly Sprint meeting
+
+**Date:** January 28th, 2025  
+**Time:** 2:00 PM – 3:05 PM  
+**Location:** Virtual 
 
 ## Attendees
 
-- Steven  
-- Jovan  
-- Michael  
-- Andrei
+- Steven \- Secretary  
+- Jovan \- Dev  
+- Michael \- Dev  
+- Andrei \- Secretary
 
 ## Absences
 
@@ -85,6 +89,36 @@ The meeting occurred on Tuesday, January 28th, from 2:00 pm to 3:05 pm. Location
 - All 4 members in attendance agreed on having a weekly meeting on Mondays after 5 pm. Meetings should take at most 1 hour, and are done on the Discord server.  
 - A message has been addressed and sent to the two other members to see if this aligns with them.
 
+## Votes
+
+All decisions were made by discussion rather than a formal vote.
+
+## Reports
+
+	No reports were presented during this meeting.
+
+## Open Forum or General Discussion:
+
+	**GitHub Wiki and Repository Settings:**
+
+- The team discussed the limitations of GitHub's wiki feature, which requires either a public repository or an upgraded organization plan. Since upgrading the organization is costly, the team considered checking with the TA or professor about making the repository public.  
+- Branch protection was also discussed, but it was not possible due to similar restrictions on the free-tier organization settings. The team decided that all changes should be done in separate branches and merged via pull requests.
+
+**Minutes Keeping and Documentation:**
+
+- There was a brief discussion about the importance of keeping detailed meeting minutes and maintaining proper documentation.  
+- The team considered using GitHub wikis or a shared Google Drive to store meeting minutes and sprint documentation.
+
+**Prototype Design Approach:**
+
+- The team briefly discussed the approach for designing the first prototype.  
+- Figma or a simple hand-drawn wireframe could be used to visualize the login page and channel list. The decision on which tool to use is left open, but a rough design should be prepared soon.
+
+**Clarification on Admin Features:**
+
+- The team deliberated on how much functionality the admin panel should have in Sprint 1\.  
+- It was concluded that an admin dashboard might not be necessary at this stage. Instead, admin-specific controls could be integrated within the existing user interface.
+
 ## Action items (by Friday January 31st)
 
 - Laith/Achal: Update the repo's folder organization (sprint folders) \+ README.md with:  
@@ -97,9 +131,19 @@ The meeting occurred on Tuesday, January 28th, from 2:00 pm to 3:05 pm. Location
 - Jovan: Turn tasks into GitHub issues with correct tags  
 - All members: create more tasks/user stories for sprint 1, and write them (with priority/risk/subtasks preferably) on the spreadsheet.
 
+## Next Meeting
+
+	Our next virtual meeting will be on Monday, February 3rd, 2025, at 8:50 PM, virtually.
+
 ## Adjournment
 
 - The meeting was adjourned at 3:05 pm (all members had nothing else to mention).
+
+Signatures
+
+	Andrei Jianu, Secretary, 2025-02-06
+
+	Duc Vinh Lam, Scrum Master, 2025-02-06
 
 ## Additional Resources
 
