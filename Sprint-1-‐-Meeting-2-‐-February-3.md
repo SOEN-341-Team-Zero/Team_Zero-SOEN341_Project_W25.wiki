@@ -17,11 +17,6 @@ Regular weekly Sprint meeting
 * Laith – Developer  
 * Achal – Present (joined at 9:25 PM)
 
-## Absences
-
-- Laith: had to attend a lab.  
-- Achal: had to TA a class.
-
 ## Call to order
 
 	The meeting was called to order at 8:50 PM, as decided by the team.
