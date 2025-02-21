@@ -4,7 +4,7 @@ Team Zero
 
 Regular weekly Sprint meeting
 
-**Date:** February 3rd, 2025  
+**Date:** February 10th, 2025  
 **Time:** 8:50 PM 9:14pm   
 **Location:** Virtual 
 
